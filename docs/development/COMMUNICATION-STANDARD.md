@@ -23,9 +23,9 @@ Publication requires separate owner authorization. Before updating `main`, confi
 
 The [QDD-64 Actuator Web CAD Manual](../../apps/web/index.html) illustrates the workflow. The local import was checked by SHA-256. A localhost Chrome preview verified rendering, orbit, exploded view, and axial cut for those HTML bytes. A separate publication task added that file in commit `59b716e8f27bd17ea2251f89750f82f0a3500d1c` and verified the remote bytes against the local checksum.
 
-## Planned work
+## Workspace entry point
 
-`AGENTS.md` is planned as a workspace entry point that can refer to this standard. Label proposed documents and capabilities as planned until the corresponding work exists. Link to existing files.
+[AGENTS.md](../../AGENTS.md) directs contributors to read and follow this standard at the start of each task. Label proposed documents and capabilities as planned until the corresponding work exists. Link to existing files.
 
 ## Task handoff
 
