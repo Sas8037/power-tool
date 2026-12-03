@@ -2,6 +2,8 @@
 
 Power Tool is a project for browser-based mechanical design inspection. Its first app, the **QDD-64 Actuator Web CAD Manual**, lets you explore a modular hollow-shaft actuator in 3D.
 
+[Open the live QDD-64 manual](https://sas8037.github.io/power-tool/)
+
 ## Current capabilities
 
 - Drag the 3D model to orbit the assembly.
@@ -10,7 +12,10 @@ Power Tool is a project for browser-based mechanical design inspection. Its firs
 
 ## Repository layout
 
-The repository contains this README and [apps/web/index.html](apps/web/index.html), the single HTML file for the manual and its viewer.
+- [index.html](index.html) redirects the GitHub Pages homepage to the manual and provides a fallback link.
+- [apps/web/index.html](apps/web/index.html) contains the QDD-64 manual and its 3D viewer.
+- [AGENTS.md](AGENTS.md) directs contributors to the communication standard at the start of each task.
+- [Communication standard](docs/development/COMMUNICATION-STANDARD.md) defines how work is handed off, verified, and accepted.
 
 ## Run a local preview
 
@@ -43,4 +48,4 @@ Open [the localhost preview](http://127.0.0.1:8000/apps/web/index.html) in a Web
 
 The browser needs internet access to load Three.js `0.160.0` and its addons from `unpkg.com`, Tailwind CSS from `cdn.tailwindcss.com`, and Inter and JetBrains Mono from Google Fonts.
 
-The preview is served only on your machine. The GitHub repository publishes the source, and public site hosting requires a separate deployment.
+The localhost preview serves the manual from your working folder. The live GitHub Pages site serves the published manual.
