@@ -96,7 +96,7 @@ Set the number of repeats, permitted run-to-run spread, and pass thresholds for 
 
 ## Repository blueprint
 
-The workspace tree contains the five files on `main` and the local Git workflow draft pending publication.
+The tree below shows the published repository layout.
 
 ```text
 power-tool/
@@ -108,7 +108,7 @@ power-tool/
 ├── docs/
 │   └── development/
 │       ├── COMMUNICATION-STANDARD.md
-│       └── GIT-WORKFLOW.md  (local draft, pending publication)
+│       └── GIT-WORKFLOW.md
 └── index.html
 ```
 
@@ -144,7 +144,7 @@ GitHub Pages serves the current static manual from `main` at `/(root)`. The [roo
 
 ## Contributing
 
-Read [AGENTS.md](AGENTS.md) at the start of each task and follow the [communication standard](docs/development/COMMUNICATION-STANDARD.md) for scope, verification, and owner review. The Git workflow is pending publication. Planned destinations in this blueprint describe future ownership.
+Read [AGENTS.md](AGENTS.md) at the start of each task and follow the [communication standard](docs/development/COMMUNICATION-STANDARD.md) for scope, verification, and owner review. See the [Git workflow](docs/development/GIT-WORKFLOW.md) for publication and deployment checks. Planned destinations in this blueprint describe future ownership.
 
 ## Run a local preview
 
